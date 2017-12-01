@@ -1,6 +1,7 @@
 Welcome to the DWCollectionView wiki!
 
 详细说明文档在：http://www.jianshu.com/p/b8b99a688d6a
+
 支持Carthage安装
 github "DawnWdf/DWCollectionView"
 
